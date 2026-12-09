@@ -960,6 +960,7 @@ p { margin: 0 0 1em; }
   gap: 10px;
   margin-bottom: 14px;
 }
+.choice-group-films { grid-template-columns: repeat(4, 1fr); }
 .choice {
   position: relative;
   display: grid;
@@ -1007,15 +1008,16 @@ p { margin: 0 0 1em; }
 @media (max-width: 640px) {
   .form-grid { grid-template-columns: 1fr; }
   .choice-group { grid-template-columns: 1fr; }
+  .choice-group-films { grid-template-columns: 1fr; }
   .booking-form { padding: 20px; }
 }
 
 /* ===== Vehicle window tinting film cards ===== */
 .film-cards {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
   gap: 22px;
-  max-width: 980px;
+  max-width: 1180px;
   margin: 0 auto;
 }
 .film-card {

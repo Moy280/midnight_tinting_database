@@ -1102,8 +1102,7 @@ p { margin: 0 0 1em; }
 }
 .nav-dd-menu a:hover,
 .nav-dd-menu a:focus-visible { background: rgba(47, 140, 255, 0.14); color: var(--blue-hot); }
-.nav-dropdown:hover .nav-dd-menu,
-.nav-dropdown:focus-within .nav-dd-menu { display: block; }
+.nav-dropdown.open .nav-dd-menu { display: block; }
 
 .film-card h3 a { color: inherit; text-decoration: none; }
 .film-card h3 a:hover { color: var(--blue-hot); }
@@ -1202,7 +1201,10 @@ p { margin: 0 0 1em; }
     background: none;
   }
   .nav-dd-menu a { padding: 12px 0; border-bottom: 1px solid var(--line); border-radius: 0; font-size: 1rem; }
-  .nav-dropdown:hover .nav-dd-menu { display: block; }
+  .nav-dd-menu { display: none; }
+  .nav-dropdown.open .nav-dd-menu { display: block; }
+  .nav-dd-toggle::after { content: " \25BE"; font-size: 0.8em; display: inline-block; transition: transform 0.2s; }
+  .nav-dropdown.open .nav-dd-toggle::after { transform: rotate(180deg); }
 }
 
 /* ===== Offers list (product pages) ===== */

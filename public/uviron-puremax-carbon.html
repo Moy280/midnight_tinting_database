@@ -115,5 +115,26 @@
     });
   })();
 </script>
+<script>
+  (function () {
+    var dropdowns = document.querySelectorAll('.nav-dropdown');
+    dropdowns.forEach(function (el) {
+      var t = el.querySelector('.nav-dd-toggle');
+      if (!t) return;
+      t.setAttribute('aria-expanded', 'false');
+      t.addEventListener('click', function (e) {
+        e.preventDefault();
+        var open = el.classList.toggle('open');
+        t.setAttribute('aria-expanded', open ? 'true' : 'false');
+        dropdowns.forEach(function (other) { if (other !== el) other.classList.remove('open'); });
+      });
+    });
+    document.addEventListener('click', function (e) {
+      dropdowns.forEach(function (el) {
+        if (!el.contains(e.target)) el.classList.remove('open');
+      });
+    });
+  })();
+</script>
 </body>
 </html>

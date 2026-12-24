@@ -1368,3 +1368,14 @@ p { margin: 0 0 1em; }
 /* Product photo across the top of each film card */
 .film-card-img { margin: -34px -30px 22px; border-radius: var(--radius) var(--radius) 0 0; overflow: hidden; }
 .film-card-img img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; }
+
+/* Header phone link, next to Book appointment (site blue) */
+.nav a.nav-phone { display: inline-flex; align-items: center; gap: 8px; color: var(--blue-hot); font-weight: 600; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+.nav a.nav-phone:hover { color: #fff; }
+.nav-phone-icon { flex: none; color: var(--blue); }
+
+/* Header spacing: phone link and Free Quote button */
+.nav a.nav-phone { margin-left: 36px; margin-right: 12px; }
+.nav a.nav-quote { margin-left: 12px; }
+.nav a.nav-quote { color: #fff; padding: 0.6em 1.3em; border-radius: 999px; }
+.nav a.nav-quote:hover { color: #fff; }

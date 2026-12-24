@@ -1323,3 +1323,38 @@ p { margin: 0 0 1em; }
 .qr-box .qr-svg { width: 100%; height: 100%; display: block; }
 
 .copy p a { color: var(--muted); }
+
+/* ===== Tint simulator ===== */
+.sim { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 28px; align-items: start; }
+.sim-stage { background: #05080f; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+.sim-stage canvas { display: block; width: 100%; height: auto; }
+.sim-controls { display: grid; gap: 18px; }
+.sim-group { border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; margin: 0; }
+.sim-group legend { padding: 0 6px; font-family: "Barlow Condensed", sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: var(--blue-hot); font-size: 0.9rem; }
+.sim-opt { display: flex; align-items: center; gap: 10px; padding: 8px 0; cursor: pointer; color: var(--text); }
+.sim-opt input, .sim-toggle input { accent-color: var(--blue-hot); width: 18px; height: 18px; }
+.sim-shades { display: flex; flex-wrap: wrap; gap: 8px; }
+.sim-shade { padding: 8px 14px; border-radius: 999px; border: 1px solid rgba(120, 170, 255, 0.28); background: var(--bg-2); color: var(--text); font: inherit; font-weight: 600; cursor: pointer; }
+.sim-shade.on, .sim-shade[aria-pressed="true"] { border-color: var(--blue-hot); background: rgba(47, 140, 255, 0.18); }
+.sim-readout { margin: 12px 0 0; color: var(--muted); }
+.sim-readout strong { color: var(--text); }
+.sim-toggle { display: flex; align-items: center; gap: 10px; cursor: pointer; color: var(--text); }
+@media (max-width: 820px) {
+  .sim { grid-template-columns: 1fr; }
+}
+
+/* ===== Film cards: spec bars and checklists ===== */
+.film-card .fc-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.film-card .tier { font-family: "Barlow Condensed", sans-serif; font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--blue-hot); border: 1px solid rgba(120, 170, 255, 0.4); border-radius: 999px; padding: 4px 10px; white-space: nowrap; }
+.film-card .fc-sub { color: var(--muted); font-size: 0.95rem; margin: 2px 0 14px; }
+.film-card .metric { margin: 12px 0 0; }
+.film-card .metric-row { display: flex; justify-content: space-between; align-items: baseline; font-family: "Barlow Condensed", sans-serif; font-size: 0.9rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.film-card .metric-row strong { color: var(--text); font-size: 1rem; letter-spacing: 0; }
+.film-card .metric-bar { height: 6px; background: rgba(255, 255, 255, 0.08); border-radius: 999px; overflow: hidden; margin-top: 6px; }
+.film-card .metric-bar span { display: block; height: 100%; background: linear-gradient(90deg, #2f8cff, #5fb0ff); border-radius: 999px; }
+.film-card .checklist { list-style: none; padding: 0; margin: 14px 0 0; }
+.film-card .checklist li { position: relative; padding-left: 22px; margin: 6px 0; color: var(--text); font-size: 0.95rem; }
+.film-card .checklist li::before { content: "\2713"; position: absolute; left: 0; color: var(--blue-hot); font-weight: 700; }
+.film-card .fc-label { font-family: "Barlow Condensed", sans-serif; font-size: 0.85rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin: 16px 0 6px; }
+.film-card .shade-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.film-card .shade-chips span { font-size: 0.8rem; padding: 4px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); }

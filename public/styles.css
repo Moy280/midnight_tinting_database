@@ -1358,3 +1358,13 @@ p { margin: 0 0 1em; }
 .film-card .fc-label { font-family: "Barlow Condensed", sans-serif; font-size: 0.85rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin: 16px 0 6px; }
 .film-card .shade-chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .film-card .shade-chips span { font-size: 0.8rem; padding: 4px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); }
+
+/* Film cards: keep buttons level across the row */
+.film-cards { align-items: stretch; }
+.film-card { display: flex; flex-direction: column; }
+.film-card .shade-chips { margin-bottom: 24px; }
+.film-card .btn { margin-top: auto; }
+
+/* Product photo across the top of each film card */
+.film-card-img { margin: -34px -30px 22px; border-radius: var(--radius) var(--radius) 0 0; overflow: hidden; }
+.film-card-img img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; }

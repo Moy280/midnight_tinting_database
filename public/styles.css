@@ -1393,3 +1393,6 @@ p { margin: 0 0 1em; }
 .film-card .fc-head h3 { margin: 0; font-size: 1.9rem; line-height: 1.05; }
 .film-card .fc-head h3 a { color: var(--text); }
 .film-card .film-brand { font-family: "Barlow Condensed", sans-serif; font-size: 0.85rem; font-weight: 700; letter-spacing: 0.3em; text-transform: uppercase; color: var(--blue); margin: 8px 0 4px; }
+
+/* Override the generic card paragraph color for the HITEK FILMS line */
+.film-card > p.film-brand { color: var(--blue); }

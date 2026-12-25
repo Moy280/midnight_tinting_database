@@ -1379,3 +1379,17 @@ p { margin: 0 0 1em; }
 .nav a.nav-quote { margin-left: 12px; }
 .nav a.nav-quote { color: #fff; padding: 0.6em 1.3em; border-radius: 999px; }
 .nav a.nav-quote:hover { color: #fff; }
+
+/* Film card spec bars: reference-style values, gradient bars, UV in cyan */
+.film-card .metric-row { font-size: 0.95rem; }
+.film-card .metric-row strong { font-family: "Barlow Condensed", sans-serif; font-size: 1.35rem; font-weight: 700; }
+.film-card .metric-bar { height: 8px; }
+.film-card .metric-bar span { background: linear-gradient(90deg, #1a6fd6, #2f8cff 60%, #5fb0ff); }
+.film-card .metric-uv .metric-bar span { background: linear-gradient(90deg, #3b6cf0, #2fb8e6); }
+.film-card .shade-chips span { font-family: "Barlow Condensed", sans-serif; font-size: 0.95rem; letter-spacing: 0.04em; padding: 6px 12px; border-radius: 10px; background: rgba(120, 170, 255, 0.06); color: var(--text); }
+.film-card .checklist li::before { content: "\2713"; }
+
+/* Card header: name and tier on one line, then HITEK FILMS, then subtitle */
+.film-card .fc-head h3 { margin: 0; font-size: 1.9rem; line-height: 1.05; }
+.film-card .fc-head h3 a { color: var(--text); }
+.film-card .film-brand { font-family: "Barlow Condensed", sans-serif; font-size: 0.85rem; font-weight: 700; letter-spacing: 0.3em; text-transform: uppercase; color: var(--blue); margin: 8px 0 4px; }

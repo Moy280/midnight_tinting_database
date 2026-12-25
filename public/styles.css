@@ -1417,3 +1417,22 @@ p { margin: 0 0 1em; }
   .film-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 .film-card { min-width: 0; }
+
+/* About page principles: icon tiles, eyebrow lines, large heading */
+.principles-head h2 { font-size: clamp(2.2rem, 4vw, 3.2rem); }
+.eyebrow-lines { display: inline-flex; align-items: center; gap: 14px; }
+.eyebrow-lines::before, .eyebrow-lines::after { content: ""; width: 44px; height: 2px; background: var(--blue); box-shadow: 0 0 12px rgba(47, 140, 255, 0.6); }
+.principles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin-top: 44px; }
+.principle { background: linear-gradient(180deg, var(--panel), var(--bg-2)); border: 1px solid var(--line); border-radius: var(--radius); padding: 30px 28px; }
+.principle-icon { display: inline-flex; align-items: center; justify-content: center; width: 52px; height: 52px; border-radius: 14px; border: 1px solid rgba(47, 140, 255, 0.4); color: var(--blue-hot); background: rgba(47, 140, 255, 0.08); margin-bottom: 22px; }
+.principle h3 { font-size: 1.35rem; margin: 0 0 10px; }
+.principle p { color: var(--muted); margin: 0; }
+@media (max-width: 820px) { .principles { grid-template-columns: 1fr; } }
+
+/* About hero: photo background, eyebrow line, pill tags */
+.about-hero { min-height: 640px; display: flex; align-items: center; padding-bottom: 80px; background: linear-gradient(180deg, rgba(5, 7, 13, 0.25) 0%, rgba(5, 7, 13, 0.5) 55%, #05070d 100%), linear-gradient(90deg, rgba(5, 7, 13, 0.95) 0%, rgba(5, 7, 13, 0.75) 45%, rgba(5, 7, 13, 0.2) 100%), url("assets/gallery-mazda-tint-1.webp") 35% 30% / 118% auto no-repeat; }
+.about-hero h1, .about-hero .lead { text-shadow: 0 2px 18px rgba(0, 0, 0, 0.7); }
+.about-eyebrow { display: inline-flex; align-items: center; gap: 14px; }
+.about-eyebrow::before { content: ""; width: 44px; height: 2px; background: var(--text); }
+.about-pills { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; padding: 0; margin: 22px 0 0; }
+.about-pills li { font-family: "Barlow Condensed", sans-serif; font-size: 0.85rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text); border: 1px solid rgba(200, 220, 255, 0.35); background: rgba(5, 7, 13, 0.45); border-radius: 999px; padding: 8px 16px; }

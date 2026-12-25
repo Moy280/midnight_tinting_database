@@ -1396,3 +1396,24 @@ p { margin: 0 0 1em; }
 
 /* Override the generic card paragraph color for the HITEK FILMS line */
 .film-card > p.film-brand { color: var(--blue); }
+
+/* Header: links on the left of the nav, phone and Free Quote pushed to the right edge */
+@media (min-width: 821px) {
+  .nav { flex: 1; justify-content: flex-start; padding-left: 36px; }
+  .nav a.nav-phone { margin-left: auto; margin-right: 18px; }
+  .nav a.nav-quote { margin-left: 0; }
+}
+
+/* Narrow desktop: keep nav text on one line and tighten spacing */
+.nav a { white-space: nowrap; }
+@media (min-width: 821px) and (max-width: 1040px) {
+  .nav { gap: 16px; padding-left: 12px; }
+  .nav a.nav-phone { margin-right: 10px; }
+  .nav a.nav-phone span { display: none; }
+}
+
+/* Film cards: columns can shrink on mid-width screens without overflowing */
+@media (min-width: 821px) {
+  .film-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.film-card { min-width: 0; }

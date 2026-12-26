@@ -1436,3 +1436,8 @@ p { margin: 0 0 1em; }
 .about-eyebrow::before { content: ""; width: 44px; height: 2px; background: var(--text); }
 .about-pills { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; padding: 0; margin: 22px 0 0; }
 .about-pills li { font-family: "Barlow Condensed", sans-serif; font-size: 0.85rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text); border: 1px solid rgba(200, 220, 255, 0.35); background: rgba(5, 7, 13, 0.45); border-radius: 999px; padding: 8px 16px; }
+
+/* Hero location line */
+.hero-location { display: flex; align-items: center; gap: 10px; margin: 18px 0 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: var(--blue-hot); }
+.loc-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--blue); box-shadow: 0 0 0 4px rgba(47, 140, 255, .2); flex: none; }
+
